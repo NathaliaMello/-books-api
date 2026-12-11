@@ -8,6 +8,7 @@ Frontend: [books-web](https://github.com/YOUR-USER/books-web) (React / Next.js).
 ## Features
 
 - User registration and login with JWT authentication
+- Role-based access control (RBAC) with two roles: USER and ADMIN
 - Create, update and list books, with dynamic filtering
 - Manage categories
 - Rate books: one rating per user per book (rating again updates it), with the book's average and vote count kept up to date
@@ -18,7 +19,7 @@ Frontend: [books-web](https://github.com/YOUR-USER/books-web) (React / Next.js).
 ## Tech stack
 
 - Java 21 and Spring Boot 4.0.4
-- Spring Security with JWT
+- Spring Security with JWT and role-based access control
 - Spring Data JPA, using JPA Specifications for dynamic filters
 - MySQL
 - RestClient for calls to the Google Books API
